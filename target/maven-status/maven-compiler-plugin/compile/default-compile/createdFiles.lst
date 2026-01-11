@@ -1,1 +1,4 @@
 com\bake\backend\BakeNCakeBackendApplication.class
+com\bake\backend\repository\UserRepository.class
+com\bake\backend\controller\AuthContoller.class
+com\bake\backend\models\Users.class
